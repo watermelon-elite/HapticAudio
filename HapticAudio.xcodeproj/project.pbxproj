@@ -257,10 +257,10 @@
             buildSettings = {
                 CODE_SIGN_IDENTITY = "-";
                 CODE_SIGN_STYLE = Manual;
-                CURRENT_PROJECT_VERSION = 7;
+                CURRENT_PROJECT_VERSION = 8;
                 ENABLE_APP_SANDBOX = NO;
                 INFOPLIST_FILE = HapticAudio/Info.plist;
-                MARKETING_VERSION = 1.4.0;
+                MARKETING_VERSION = 1.4.1;
                 PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.player;
                 PRODUCT_NAME = "Haptic Audio";
                 SWIFT_OBJC_BRIDGING_HEADER = HapticAudio/MoonshineBridge.h;
@@ -273,12 +273,12 @@
                 CODE_SIGN_IDENTITY = "-";
                 CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
                 CODE_SIGN_STYLE = Manual;
-                CURRENT_PROJECT_VERSION = 7;
+                CURRENT_PROJECT_VERSION = 8;
                 DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
                 DEPLOYMENT_POSTPROCESSING = YES;
                 ENABLE_APP_SANDBOX = NO;
                 INFOPLIST_FILE = HapticAudio/Info.plist;
-                MARKETING_VERSION = 1.4.0;
+                MARKETING_VERSION = 1.4.1;
                 PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.player;
                 PRODUCT_NAME = "Haptic Audio";
                 STRIP_INSTALLED_PRODUCT = YES;

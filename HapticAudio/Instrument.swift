@@ -90,7 +90,10 @@ struct Instrument: View {
                 HStack(spacing: 5) {
                     Image(systemName: "hand.tap").font(.system(size: 16)).accessibilityHidden(true)
                     Menu(player.output.rawValue) {
-                        Picker("Trackpad output", selection: Binding(get: { player.output }, set: chat.setOutput)) {
+                        // The explicit closure avoids a Swift 6.3 compiler crash converting the actor-isolated method.
+                        Picker("Trackpad output", selection: Binding(
+                            get: { player.output }, set: { output in chat.setOutput(output) }
+                        )) {
                             ForEach(TrackpadOutput.allCases) { output in Text(output.rawValue).tag(output) }
                         }
                     }

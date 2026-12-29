@@ -4,10 +4,10 @@
 
 ## Check a download
 
-Download the macOS ZIP and its matching `.sha256` file into the same folder. For version 1.4.0, run the following there before unzipping.
+Download the macOS ZIP and its matching `.sha256` file into the same folder. For version 1.4.1, run the following there before unzipping.
 
 ```sh
-shasum -a 256 -c Haptic-Audio-1.4.0-macOS.zip.sha256
+shasum -a 256 -c Haptic-Audio-1.4.1-macOS.zip.sha256
 ```
 
 An `OK` result means the ZIP matches the published checksum. If the check fails, discard it and download both files again. The release uses an ad-hoc signature and has no Apple notarization. If macOS blocks it, you can [build from the same source](../README.md#build-from-source) using the release tag.
