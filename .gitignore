@@ -1,0 +1,20 @@
+# Xcode and local builds
+Build/
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.xcresult
+*.dSYM/
+*.app/
+*.zip
+
+# Machine-local files and signing material
+.DS_Store
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile

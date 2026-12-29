@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a problem with playback, speech, or music analysis.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Please omit private recordings, transcripts, endpoint credentials, and full paths from logs and screenshots.
+  - type: input
+    id: environment
+    attributes:
+      label: App version, macOS version, and Mac model
+      placeholder: Haptic Audio 1.4.0, macOS 26, MacBook Air M2
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Trackpad
+      options:
+        - Built-in Force Touch
+        - Magic Trackpad
+        - Both
+        - Unrelated to output
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Start with the mode you chose and include any relevant settings or file formats.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

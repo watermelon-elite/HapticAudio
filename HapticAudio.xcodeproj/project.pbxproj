@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        BC0000000000000000000021 /* HapticAudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000011 /* HapticAudioApp.swift */; };
+        BC0000000000000000000022 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000012 /* PlayerView.swift */; };
+        BC0000000000000000000023 /* PlayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000013 /* PlayerModel.swift */; };
+        BC0000000000000000000024 /* AudioAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000014 /* AudioAnalysis.swift */; };
+        BC0000000000000000000025 /* HapticPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000015 /* HapticPlayback.swift */; };
+        BC0000000000000000000026 /* TrackpadMotor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000016 /* TrackpadMotor.swift */; };
+        BC0000000000000000000027 /* LICENSE-NoSpeaker.txt in Resources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000018 /* LICENSE-NoSpeaker.txt */; };
+        BC0000000000000000000073 /* LICENSE-Moonshine.txt in Resources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000083 /* LICENSE-Moonshine.txt */; };
+        BC0000000000000000000028 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000019 /* AppIcon.icns */; };
+        BC0000000000000000000029 /* VocalSeparation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000001A /* VocalSeparation.swift */; };
+        BC000000000000000000002A /* ClarityAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000001B /* ClarityAnalysis.swift */; };
+        BC000000000000000000002B /* LyricsTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000001C /* LyricsTimeline.swift */; };
+        BC000000000000000000002C /* LyricTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000001D /* LyricTranscriber.swift */; };
+        BC0000000000000000000050 /* Moonshine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000060 /* Moonshine.swift */; };
+        BC0000000000000000000051 /* MicrophoneCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000061 /* MicrophoneCapture.swift */; };
+        BC0000000000000000000052 /* HapticSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000062 /* HapticSpeech.swift */; };
+        BC0000000000000000000053 /* ChatReply.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000063 /* ChatReply.swift */; };
+        BC0000000000000000000054 /* ChatModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000064 /* ChatModel.swift */; };
+        BC0000000000000000000055 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000065 /* ChatView.swift */; };
+        BC0000000000000000000070 /* HapticEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000080 /* HapticEffect.swift */; };
+        BC0000000000000000000071 /* Instrument.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000081 /* Instrument.swift */; };
+        BC0000000000000000000072 /* SpeakView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000082 /* SpeakView.swift */; };
+        AA0000000000000000000010 /* PlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000000; };
+        AA0000000000000000000011 /* SpeechTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        BC0000000000000000000010 /* Haptic Audio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "Haptic Audio.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+        BC0000000000000000000011 /* HapticAudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticAudioApp.swift; sourceTree = "<group>"; };
+        BC0000000000000000000012 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+        BC0000000000000000000013 /* PlayerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerModel.swift; sourceTree = "<group>"; };
+        BC0000000000000000000014 /* AudioAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAnalysis.swift; sourceTree = "<group>"; };
+        BC0000000000000000000015 /* HapticPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticPlayback.swift; sourceTree = "<group>"; };
+        BC0000000000000000000016 /* TrackpadMotor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadMotor.swift; sourceTree = "<group>"; };
+        BC0000000000000000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        BC0000000000000000000018 /* LICENSE-NoSpeaker.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "LICENSE-NoSpeaker.txt"; sourceTree = "<group>"; };
+        BC0000000000000000000083 /* LICENSE-Moonshine.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "LICENSE-Moonshine.txt"; sourceTree = "<group>"; };
+        BC0000000000000000000019 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+        BC000000000000000000001A /* VocalSeparation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocalSeparation.swift; sourceTree = "<group>"; };
+        BC000000000000000000001B /* ClarityAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClarityAnalysis.swift; sourceTree = "<group>"; };
+        BC000000000000000000001C /* LyricsTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsTimeline.swift; sourceTree = "<group>"; };
+        BC000000000000000000001D /* LyricTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricTranscriber.swift; sourceTree = "<group>"; };
+        BC0000000000000000000060 /* Moonshine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Moonshine.swift; sourceTree = "<group>"; };
+        BC0000000000000000000061 /* MicrophoneCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneCapture.swift; sourceTree = "<group>"; };
+        BC0000000000000000000062 /* HapticSpeech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticSpeech.swift; sourceTree = "<group>"; };
+        BC0000000000000000000063 /* ChatReply.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatReply.swift; sourceTree = "<group>"; };
+        BC0000000000000000000064 /* ChatModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModel.swift; sourceTree = "<group>"; };
+        BC0000000000000000000065 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+        BC0000000000000000000066 /* MoonshineBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MoonshineBridge.h; sourceTree = "<group>"; };
+        BC0000000000000000000080 /* HapticEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticEffect.swift; sourceTree = "<group>"; };
+        BC0000000000000000000081 /* Instrument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Instrument.swift; sourceTree = "<group>"; };
+        BC0000000000000000000082 /* SpeakView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakView.swift; sourceTree = "<group>"; };
+        AA0000000000000000000000 /* PlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTests.swift; sourceTree = "<group>"; };
+        AA0000000000000000000001 /* SpeechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTests.swift; sourceTree = "<group>"; };
+        AA0000000000000000000002 /* HapticAudioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = HapticAudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+        AA0000000000000000000008 = {
+            isa = PBXContainerItemProxy;
+            containerPortal = BC0000000000000000000001 /* Project object */;
+            proxyType = 1;
+            remoteGlobalIDString = BC0000000000000000000005;
+            remoteInfo = HapticAudio;
+        };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+        AA0000000000000000000007 = {
+            isa = PBXTargetDependency;
+            target = BC0000000000000000000005 /* HapticAudio */;
+            targetProxy = AA0000000000000000000008;
+        };
+/* End PBXTargetDependency section */
+
+/* Begin PBXGroup section */
+        BC0000000000000000000002 = {
+            isa = PBXGroup;
+            children = ( BC0000000000000000000003 /* HapticAudio */, AA0000000000000000000003 /* HapticAudioTests */, BC0000000000000000000004 /* Products */, );
+            sourceTree = "<group>";
+        };
+        BC0000000000000000000003 /* HapticAudio */ = {
+            isa = PBXGroup;
+            children = (
+                BC0000000000000000000011 /* HapticAudioApp.swift */,
+                BC0000000000000000000080 /* HapticEffect.swift */,
+                BC0000000000000000000081 /* Instrument.swift */,
+                BC0000000000000000000082 /* SpeakView.swift */,
+                BC0000000000000000000012 /* PlayerView.swift */,
+                BC0000000000000000000013 /* PlayerModel.swift */,
+                BC0000000000000000000014 /* AudioAnalysis.swift */,
+                BC0000000000000000000015 /* HapticPlayback.swift */,
+                BC0000000000000000000016 /* TrackpadMotor.swift */,
+                BC000000000000000000001A /* VocalSeparation.swift */,
+                BC000000000000000000001B /* ClarityAnalysis.swift */,
+                BC000000000000000000001C /* LyricsTimeline.swift */,
+                BC000000000000000000001D /* LyricTranscriber.swift */,
+                BC0000000000000000000060 /* Moonshine.swift */,
+                BC0000000000000000000061 /* MicrophoneCapture.swift */,
+                BC0000000000000000000062 /* HapticSpeech.swift */,
+                BC0000000000000000000063 /* ChatReply.swift */,
+                BC0000000000000000000064 /* ChatModel.swift */,
+                BC0000000000000000000065 /* ChatView.swift */,
+                BC0000000000000000000066 /* MoonshineBridge.h */,
+                BC0000000000000000000017 /* Info.plist */,
+                BC0000000000000000000018 /* LICENSE-NoSpeaker.txt */,
+                BC0000000000000000000083 /* LICENSE-Moonshine.txt */,
+                BC0000000000000000000019 /* AppIcon.icns */,
+            );
+            path = HapticAudio;
+            sourceTree = "<group>";
+        };
+        BC0000000000000000000004 /* Products */ = {
+            isa = PBXGroup;
+            children = ( BC0000000000000000000010 /* Haptic Audio.app */, AA0000000000000000000002 /* HapticAudioTests.xctest */, );
+            name = Products;
+            sourceTree = "<group>";
+        };
+        AA0000000000000000000003 /* HapticAudioTests */ = {
+            isa = PBXGroup;
+            children = (
+                AA0000000000000000000000 /* PlayerTests.swift */,
+                AA0000000000000000000001 /* SpeechTests.swift */,
+            );
+            path = HapticAudioTests;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        BC0000000000000000000005 /* HapticAudio */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = BC0000000000000000000041 /* Build configuration list for PBXNativeTarget "HapticAudio" */;
+            buildPhases = ( BC0000000000000000000030 /* Sources */, BC0000000000000000000031 /* Resources */, );
+            buildRules = ();
+            dependencies = ();
+            name = HapticAudio;
+            productName = "Haptic Audio";
+            productReference = BC0000000000000000000010 /* Haptic Audio.app */;
+            productType = "com.apple.product-type.application";
+        };
+        AA0000000000000000000004 /* HapticAudioTests */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = AA0000000000000000000005;
+            buildPhases = ( AA0000000000000000000006 /* Sources */, );
+            buildRules = ();
+            dependencies = ( AA0000000000000000000007 /* HapticAudio */, );
+            name = HapticAudioTests;
+            productName = HapticAudioTests;
+            productReference = AA0000000000000000000002;
+            productType = "com.apple.product-type.bundle.unit-test";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        BC0000000000000000000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; };
+            buildConfigurationList = BC0000000000000000000040 /* Build configuration list for PBXProject "HapticAudio" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = ( en, Base, );
+            mainGroup = BC0000000000000000000002;
+            productRefGroup = BC0000000000000000000004 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = ( BC0000000000000000000005 /* HapticAudio */, AA0000000000000000000004 /* HapticAudioTests */, );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        BC0000000000000000000031 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                BC0000000000000000000027 /* LICENSE-NoSpeaker.txt in Resources */,
+                BC0000000000000000000073 /* LICENSE-Moonshine.txt in Resources */,
+                BC0000000000000000000028 /* AppIcon.icns in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        BC0000000000000000000030 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                BC0000000000000000000021 /* HapticAudioApp.swift in Sources */,
+                BC0000000000000000000070 /* HapticEffect.swift in Sources */,
+                BC0000000000000000000071 /* Instrument.swift in Sources */,
+                BC0000000000000000000072 /* SpeakView.swift in Sources */,
+                BC0000000000000000000022 /* PlayerView.swift in Sources */,
+                BC0000000000000000000023 /* PlayerModel.swift in Sources */,
+                BC0000000000000000000024 /* AudioAnalysis.swift in Sources */,
+                BC0000000000000000000025 /* HapticPlayback.swift in Sources */,
+                BC0000000000000000000026 /* TrackpadMotor.swift in Sources */,
+                BC0000000000000000000050 /* Moonshine.swift in Sources */,
+                BC0000000000000000000051 /* MicrophoneCapture.swift in Sources */,
+                BC0000000000000000000052 /* HapticSpeech.swift in Sources */,
+                BC0000000000000000000053 /* ChatReply.swift in Sources */,
+                BC0000000000000000000054 /* ChatModel.swift in Sources */,
+                BC0000000000000000000055 /* ChatView.swift in Sources */,
+                BC000000000000000000002C /* LyricTranscriber.swift in Sources */,
+                BC000000000000000000002B /* LyricsTimeline.swift in Sources */,
+                BC000000000000000000002A /* ClarityAnalysis.swift in Sources */,
+                BC0000000000000000000029 /* VocalSeparation.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA0000000000000000000006 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                AA0000000000000000000010 /* PlayerTests.swift in Sources */,
+                AA0000000000000000000011 /* SpeechTests.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        BC0000000000000000000042 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                SDKROOT = macosx;
+                ENABLE_TESTABILITY = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 6.0;
+            };
+            name = Debug;
+        };
+        BC0000000000000000000043 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                SDKROOT = macosx;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_VERSION = 6.0;
+            };
+            name = Release;
+        };
+        BC0000000000000000000044 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                CURRENT_PROJECT_VERSION = 7;
+                ENABLE_APP_SANDBOX = NO;
+                INFOPLIST_FILE = HapticAudio/Info.plist;
+                MARKETING_VERSION = 1.4.0;
+                PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.player;
+                PRODUCT_NAME = "Haptic Audio";
+                SWIFT_OBJC_BRIDGING_HEADER = HapticAudio/MoonshineBridge.h;
+            };
+            name = Debug;
+        };
+        BC0000000000000000000045 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+                CODE_SIGN_STYLE = Manual;
+                CURRENT_PROJECT_VERSION = 7;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                DEPLOYMENT_POSTPROCESSING = YES;
+                ENABLE_APP_SANDBOX = NO;
+                INFOPLIST_FILE = HapticAudio/Info.plist;
+                MARKETING_VERSION = 1.4.0;
+                PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.player;
+                PRODUCT_NAME = "Haptic Audio";
+                STRIP_INSTALLED_PRODUCT = YES;
+                SWIFT_OBJC_BRIDGING_HEADER = HapticAudio/MoonshineBridge.h;
+            };
+            name = Release;
+        };
+        AA0000000000000000000009 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.tests;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Haptic Audio.app/Contents/MacOS/Haptic Audio";
+            };
+            name = Debug;
+        };
+        AA000000000000000000000A /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_BUNDLE_IDENTIFIER = local.hapticaudio.tests;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Haptic Audio.app/Contents/MacOS/Haptic Audio";
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        BC0000000000000000000040 /* Build configuration list for PBXProject "HapticAudio" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (BC0000000000000000000042 /* Debug */, BC0000000000000000000043 /* Release */,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        BC0000000000000000000041 /* Build configuration list for PBXNativeTarget "HapticAudio" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (BC0000000000000000000044 /* Debug */, BC0000000000000000000045 /* Release */,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        AA0000000000000000000005 /* HapticAudioTests */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AA0000000000000000000009 /* Debug */, AA000000000000000000000A /* Release */,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+
+    };
+    rootObject = BC0000000000000000000001 /* Project object */;
+}
